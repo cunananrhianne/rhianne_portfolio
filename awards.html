@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Awards | Rhianne Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* HEADER */
+
+header{
+background:#ff69b4;
+padding:15px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+width:90%;
+margin:auto;
+flex-wrap:wrap;
+}
+
+nav h1{
+color:white;
+font-size:28px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+flex-wrap:wrap;
+}
+
+nav ul li{
+margin:5px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+padding:10px 15px;
+font-weight:bold;
+transition:0.3s;
+border-radius:5px;
+}
+
+nav ul li a:hover{
+background:white;
+color:#ff69b4;
+}
+
+/* BURGER MENU */
+
+.menu-toggle{
+display:none;
+font-size:32px;
+color:white;
+cursor:pointer;
+}
+
+/* HERO SECTION */
+
+.hero{
+background:#8b8b8b;
+padding:120px 20px;
+text-align:center;
+border-bottom:4px solid #ff69b4;
+}
+
+.hero h2{
+font-size:70px;
+color:white;
+margin-bottom:25px;
+}
+
+.hero p{
+font-size:22px;
+color:white;
+max-width:950px;
+margin:auto;
+line-height:2;
+}
+
+/* CONTAINER */
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:60px 0;
+}
+
+/* CARD */
+
+.card{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+margin-bottom:40px;
+border-left:8px solid #ff69b4;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h2{
+color:#ff1493;
+margin-bottom:20px;
+font-size:35px;
+}
+
+.card p{
+font-size:18px;
+line-height:2;
+color:#555;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+transition:0.3s;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.gallery img:hover{
+transform:scale(1.03);
+}
+
+/* AWARD BOXES */
+
+.award-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.award-box{
+background:white;
+padding:30px;
+border-radius:20px;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+border-left:7px solid #ff69b4;
+}
+
+.award-box:hover{
+transform:translateY(-8px);
+}
+
+.award-box h3{
+color:#ff1493;
+margin-bottom:15px;
+font-size:26px;
+}
+
+.award-box p{
+line-height:1.9;
+color:#555;
+font-size:17px;
+}
+
+/* SPECIAL PINK SECTION */
+
+.special-wrapper{
+width:90%;
+max-width:1300px;
+margin:70px auto;
+}
+
+.special-banner{
+background:#ef63ab;
+padding:70px 40px;
+text-align:center;
+border-radius:30px;
+}
+
+.special-banner h2{
+font-size:75px;
+color:white;
+margin-bottom:30px;
+font-weight:bold;
+}
+
+.special-banner p{
+font-size:24px;
+color:white;
+line-height:2;
+max-width:950px;
+margin:auto;
+}
+
+/* FOOTER */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+border-top:4px solid #ff69b4;
+font-size:18px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.menu-toggle{
+display:block;
+}
+
+nav{
+flex-direction:column;
+align-items:flex-start;
+}
+
+nav ul{
+display:none;
+flex-direction:column;
+width:100%;
+background:#ff69b4;
+margin-top:15px;
+}
+
+nav ul.active{
+display:flex;
+}
+
+nav ul li{
+width:100%;
+}
+
+nav ul li a{
+display:block;
+width:100%;
+}
+
+.hero h2{
+font-size:42px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.special-banner{
+padding:50px 20px;
+}
+
+.special-banner h2{
+font-size:40px;
+}
+
+.special-banner p{
+font-size:18px;
+}
+
+.card{
+padding:25px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<h1>Rhianne Portfolio</h1>
+
+<div class="menu-toggle" id="menu-toggle">
+☰
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="journey.html">Journey</a></li>
+<li><a href="interests.html">Interests</a></li>
+<li><a href="awards.html">Awards</a></li>
+<li><a href="mygoal.html">My Goals</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<h2>Achievements & Awards</h2>
+
+<p>
+Every achievement represents dedication, perseverance, confidence, and passion for learning. 
+These moments inspire me to continue improving myself and reaching greater success in the future.
+</p>
+
+</section>
+
+<div class="container">
+
+<!-- ACADEMIC EXCELLENCE -->
+
+<div class="card">
+
+<h2>Academic Excellence Award</h2>
+
+<p>
+Receiving academic awards became one of the most memorable parts of my student journey. 
+These recognitions remind me to continue striving for excellence, believing in my abilities, 
+and working hard to achieve my dreams and aspirations in life.
+</p>
+
+<div class="gallery">
+
+<img src="1.jfif" alt="Award Photo 1">
+<img src="2.jfif" alt="Award Photo 2">
+<img src="3.jfif" alt="Award Photo 3">
+<img src="4.jfif" alt="Award Photo 4">
+
+</div>
+
+</div>
+
+<!-- OTHER AWARDS -->
+
+<div class="award-grid">
+
+<div class="award-box">
+
+<h3>Leadership Recognition</h3>
+
+<p>
+Recognized for leadership skills, teamwork, responsibility, and active participation in school and community activities.
+</p>
+
+</div>
+
+<div class="award-box">
+
+<h3>Creative Project Award</h3>
+
+<p>
+Awarded for creativity, originality, and effort in designing projects, presentations, and innovative activities.
+</p>
+
+</div>
+
+<div class="award-box">
+
+<h3>Outstanding Participation</h3>
+
+<p>
+Received appreciation for participating in academic programs, extracurricular activities, and school events.
+</p>
+
+</div>
+
+<div class="award-box">
+
+<h3>Dedication Award</h3>
+
+<p>
+Recognized for commitment, perseverance, positivity, and determination toward learning and personal growth.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SPECIAL PINK SECTION -->
+
+<div class="special-wrapper">
+
+<section class="special-banner">
+
+<h2>Dream • Believe • Achieve</h2>
+
+<p>
+Every dream starts with courage and determination. No matter how difficult the journey becomes, 
+I will continue striving to achieve success, grow as a person, and make my family proud.
+</p>
+
+</section>
+
+</div>
+
+<footer>
+
+<p>
+© 2026 Cunanan Rhianne M. | Personal Portfolio Website
+</p>
+
+</footer>
+
+<script>
+
+const menuToggle = document.getElementById("menu-toggle");
+const navMenu = document.querySelector("nav ul");
+
+menuToggle.addEventListener("click", () => {
+navMenu.classList.toggle("active");
+});
+
+</script>
+
+</body>
+</html>

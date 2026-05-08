@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Rhianne Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* HEADER */
+
+header{
+    background:#ff69b4;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* LOGO */
+
+nav h1{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+}
+
+/* MENU */
+
+.menu-toggle{
+    display:none;
+    font-size:32px;
+    color:white;
+    cursor:pointer;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:10px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    font-weight:bold;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    background:white;
+    color:#ff69b4;
+}
+
+/* HERO */
+
+.hero{
+    background:#808080;
+    border-bottom:4px solid #ff69b4;
+    padding:100px 20px;
+    text-align:center;
+    color:white;
+}
+
+.hero h2{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    max-width:900px;
+    margin:auto;
+    line-height:2;
+}
+
+/* CONTAINER */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:60px auto;
+}
+
+/* TITLE */
+
+.gallery-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.gallery-title h2{
+    color:#ff1493;
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.gallery-title p{
+    color:#555;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* GALLERY */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+/* CARD */
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+    border-top:5px solid #ff69b4;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* IMAGE */
+
+.card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+
+/* CONTENT */
+
+.card-content{
+    padding:25px;
+}
+
+.card-content h3{
+    color:#ff1493;
+    margin-bottom:15px;
+    font-size:26px;
+}
+
+.card-content p{
+    color:#555;
+    line-height:1.9;
+    font-size:16px;
+}
+
+/* MEMORIES SECTION */
+
+.memories{
+    background:#ff69b4;
+    color:white;
+    text-align:center;
+    padding:70px 30px;
+    border-radius:35px;
+    margin-top:70px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.memories h2{
+    font-size:55px;
+    margin-bottom:25px;
+}
+
+.memories p{
+    font-size:22px;
+    line-height:2;
+    max-width:900px;
+    margin:auto;
+}
+
+/* FOOTER */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:60px;
+    border-top:4px solid #ff69b4;
+    font-size:18px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+nav{
+    flex-wrap:wrap;
+}
+
+.menu-toggle{
+    display:block;
+}
+
+nav ul{
+    width:100%;
+    display:none;
+    flex-direction:column;
+    text-align:center;
+    margin-top:15px;
+    background:#ff69b4;
+}
+
+nav ul.show{
+    display:flex;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.hero{
+    padding:80px 20px;
+}
+
+.hero h2{
+    font-size:42px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.gallery-title h2{
+    font-size:35px;
+}
+
+.memories{
+    padding:50px 20px;
+    border-radius:25px;
+}
+
+.memories h2{
+    font-size:38px;
+}
+
+.memories p{
+    font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<h1>Rhianne Portfolio</h1>
+
+<div class="menu-toggle" id="menu-toggle">
+☰
+</div>
+
+<ul id="menu">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="journey.html">Journey</a></li>
+<li><a href="interests.html">Interests</a></li>
+<li><a href="awards.html">Awards</a></li>
+<li><a href="mygoal.html">My Goals</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<h2>My Gallery</h2>
+
+<p>
+A collection of memories, achievements, school activities, and meaningful experiences that represent my journey and personality.
+</p>
+
+</div>
+
+</section>
+
+<!-- CONTAINER -->
+
+<div class="container">
+
+<!-- TITLE -->
+
+<div class="gallery-title">
+
+<h2>Photo Collection</h2>
+
+<p>
+Every picture tells a story of hard work, friendship, growth, and unforgettable memories throughout my academic and personal journey.
+</p>
+
+</div>
+
+<!-- GALLERY -->
+
+<div class="gallery">
+
+<!-- CARD 1 -->
+
+<div class="card">
+
+<img src="1.jfif" alt="Pre-Elem">
+
+<div class="card-content">
+
+<h3>PRE-ELEM</h3>
+
+<p>
+“My little self proudly completing pre-elementary and receiving awards.”
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="card">
+
+<img src="2.jfif" alt="Batch 2018">
+
+<div class="card-content">
+
+<h3>BATCH 2018</h3>
+
+<p>
+“Recognition Day 2018 — proud moments, hard work, and happy memories.”
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="card">
+
+<img src="3.jfif" alt="Grade 6">
+
+<div class="card-content">
+
+<h3>GRADE 6</h3>
+
+<p>
+“Done elementary graduation class picture — one of the memories I’ll always cherish.”
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 4 -->
+
+<div class="card">
+
+<img src="4.jfif" alt="Division Schools Conference">
+
+<div class="card-content">
+
+<h3>DIVISION SCHOOLS CONFERENCE</h3>
+
+<p>
+“My favorite achievement in elementary was winning in Filipino Editorial Writing and being Best in Filipino.”
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 5 -->
+
+<div class="card">
+
+<img src="5.jfif" alt="Senior High School">
+
+<div class="card-content">
+
+<h3>SENIOR HIGH SCHOOL</h3>
+
+<p>
+“Unexpectedly becoming one of the academic awardees — a reminder that hard work still pays off.”
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 6 -->
+
+<div class="card">
+
+<img src="6.jfif" alt="Journalist">
+
+<div class="card-content">
+
+<h3>JOURNALIST</h3>
+
+<p>
+“Competing in another school as a Filipino column writing journalist while proudly carrying the name of my school.”
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- MEMORIES -->
+
+<div class="memories">
+
+<h2>Memories and Experiences</h2>
+
+<p>
+“Every photo represents a meaningful chapter of my life filled with learning, friendship, achievements, and personal growth.”
+</p>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Cunanan Rhianne M. | Personal Portfolio Website
+</p>
+
+</footer>
+
+<script>
+
+const menuToggle = document.getElementById("menu-toggle");
+const menu = document.getElementById("menu");
+
+menuToggle.onclick = function(){
+menu.classList.toggle("show");
+}
+
+</script>
+
+</body>
+</html>

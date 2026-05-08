@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Rhianne Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+/* HERO SECTION */
+
+.hero{
+    background:#8b8b8b;
+    color:white;
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 20px;
+    border-bottom:4px solid #ff69b4;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    margin-bottom:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.hero h1{
+    font-size:75px;
+    line-height:1.2;
+    margin-bottom:25px;
+}
+
+.hero h1 span{
+    color:#ff69b4;
+}
+
+.hero p{
+    font-size:28px;
+    line-height:2;
+    margin-bottom:40px;
+}
+
+/* BUTTON INSIDE HERO */
+
+.btn{
+    display:inline-block;
+    background:#ff69b4;
+    color:white;
+    text-decoration:none;
+    padding:18px 40px;
+    border-radius:18px;
+    font-size:22px;
+    font-weight:bold;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.btn:hover{
+    background:#ff1493;
+    transform:translateY(-5px);
+}
+
+/* MAIN CONTAINER */
+
+.container{
+    max-width:1200px;
+    margin:60px auto;
+    padding:0 20px;
+}
+
+/* INTRO SECTION */
+
+.intro{
+    background:white;
+    padding:45px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom:50px;
+}
+
+.intro h2{
+    color:#ff1493;
+    font-size:45px;
+    margin-bottom:25px;
+    text-align:center;
+}
+
+.about-text{
+    font-size:20px;
+    line-height:2;
+    color:#555;
+    text-align:center;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    border-left:8px solid #ff69b4;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#ff1493;
+    margin-bottom:18px;
+    font-size:28px;
+}
+
+.card p{
+    color:#555;
+    line-height:1.9;
+    font-size:18px;
+}
+
+/* SPECIAL BANNER */
+
+.special-banner{
+    background:#ff69b4;
+    width:95%;
+    max-width:1300px;
+    margin:80px auto;
+    padding:80px 40px;
+    border-radius:35px;
+    text-align:center;
+    color:white;
+}
+
+.special-banner h2{
+    font-size:70px;
+    margin-bottom:30px;
+}
+
+.special-banner p{
+    font-size:26px;
+    line-height:2;
+    max-width:950px;
+    margin:auto;
+}
+
+/* FOOTER */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+    border-top:4px solid #ff69b4;
+    font-size:18px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.hero img{
+    width:140px;
+    height:140px;
+}
+
+.btn{
+    font-size:18px;
+    padding:15px 30px;
+}
+
+.intro{
+    padding:30px 20px;
+}
+
+.intro h2{
+    font-size:35px;
+}
+
+.about-text{
+    font-size:18px;
+}
+
+.special-banner{
+    padding:50px 25px;
+}
+
+.special-banner h2{
+    font-size:42px;
+}
+
+.special-banner p{
+    font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<img src="1.jpg" alt="Profile">
+
+<h1>
+Hello, I'm <span>Cunanan Rhianne M.</span>
+</h1>
+
+<p>
+Aspiring Web Designer • Creative Student • Future Web Developer
+</p>
+
+<a href="index.html" class="btn">
+Explore My Portfolio
+</a>
+
+</div>
+
+</section>
+
+<!-- INTRODUCTION -->
+
+<div class="container">
+
+<section class="intro">
+
+<h2>Short Introduction</h2>
+
+<p class="about-text">
+
+Good day everyone.<br><br>
+
+I am <strong>Cunanan Rhianne M.</strong>, an aspiring web designer and creative student who is passionate about technology and digital creativity.
+I enjoy learning modern web development and creating responsive websites that are visually appealing and user-friendly.
+<br><br>
+
+As a student, I believe that creativity and determination are important in achieving success.
+I continuously improve my skills in HTML, CSS, and web designing while exploring new ideas and techniques in website development.
+<br><br>
+
+This personal portfolio website represents my journey, experiences, achievements, and passion for web design.
+It reflects my dedication to learning and my dream of becoming a successful web developer in the future.
+
+</p>
+
+</section>
+
+<!-- CARDS -->
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🌸 Creativity</h3>
+
+<p>
+I enjoy creating beautiful and responsive website designs with modern layouts and user-friendly interfaces.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>📸 Hobbies</h3>
+
+<p>
+I love photography, editing, exploring social media trends, and discovering creative digital ideas.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>💡 Passion</h3>
+
+<p>
+I am passionate about technology, web development, and learning new skills that improve my creativity.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>✨ Dreams</h3>
+
+<p>
+My dream is to become a professional web developer and build inspiring websites for people and businesses.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+© 2026 CUNANAN RHIANNE M. | Personal Portfolio Website
+
+</footer>
+
+</body>
+</html>

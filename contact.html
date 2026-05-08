@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* HEADER */
+
+header{
+background:#ff69b4;
+padding:15px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+width:90%;
+margin:auto;
+flex-wrap:wrap;
+position:relative;
+}
+
+nav h1{
+color:white;
+font-size:32px;
+}
+
+/* BURGER MENU */
+
+.menu-toggle{
+display:none;
+font-size:32px;
+color:white;
+cursor:pointer;
+}
+
+/* NAVIGATION */
+
+nav ul{
+display:flex;
+list-style:none;
+flex-wrap:wrap;
+}
+
+nav ul li{
+margin:5px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+padding:10px 15px;
+font-weight:bold;
+border-radius:5px;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+background:white;
+color:#ff69b4;
+}
+
+/* HERO SECTION */
+
+.hero{
+background:#808080;
+padding:120px 20px;
+text-align:center;
+color:white;
+border-bottom:4px solid #ff69b4;
+}
+
+.hero h2{
+font-size:65px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+max-width:850px;
+margin:auto;
+line-height:2;
+}
+
+/* CONTACT SECTION */
+
+.container{
+width:90%;
+max-width:1100px;
+margin:70px auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+/* CONTACT INFO */
+
+.contact-info{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-info h2{
+color:#ff1493;
+font-size:40px;
+margin-bottom:25px;
+}
+
+.contact-info p{
+font-size:18px;
+line-height:2;
+color:#555;
+margin-bottom:20px;
+}
+
+.info-box{
+background:#ffe4f2;
+padding:18px;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.info-box strong{
+color:#ff1493;
+}
+
+/* SOCIAL BUTTONS */
+
+.socials{
+margin-top:30px;
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.socials a{
+text-decoration:none;
+padding:14px 22px;
+border-radius:8px;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+.facebook{
+background:#1877f2;
+}
+
+.instagram{
+background:#e1306c;
+}
+
+.socials a:hover{
+transform:scale(1.05);
+}
+
+/* FORM */
+
+.contact-form{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form h2{
+color:#ff1493;
+font-size:40px;
+margin-bottom:25px;
+}
+
+input,
+textarea{
+width:100%;
+padding:15px;
+margin-top:15px;
+border:1px solid #ccc;
+border-radius:10px;
+font-size:16px;
+outline:none;
+transition:0.3s;
+}
+
+input:focus,
+textarea:focus{
+border-color:#ff69b4;
+box-shadow:0 0 5px rgba(255,105,180,0.5);
+}
+
+button{
+margin-top:20px;
+padding:15px 25px;
+border:none;
+background:#ff69b4;
+color:white;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+border-radius:10px;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff1493;
+transform:translateY(-3px);
+}
+
+/* FOOTER */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:25px;
+font-size:18px;
+margin-top:50px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:row;
+justify-content:space-between;
+align-items:center;
+}
+
+.menu-toggle{
+display:block;
+}
+
+nav ul{
+display:none;
+flex-direction:column;
+width:100%;
+background:#ff69b4;
+margin-top:15px;
+padding:10px 0;
+border-radius:10px;
+}
+
+nav ul.active{
+display:flex;
+}
+
+nav ul li{
+text-align:center;
+margin:10px 0;
+}
+
+.hero h2{
+font-size:42px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.container{
+grid-template-columns:1fr;
+}
+
+.contact-info h2,
+.contact-form h2{
+font-size:30px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<nav>
+
+<h1>Rhianne Portfolio</h1>
+
+<!-- BURGER MENU -->
+<div class="menu-toggle" id="menu-toggle">
+☰
+</div>
+
+<ul id="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="journey.html">Journey</a></li>
+<li><a href="interests.html">Interests</a></li>
+<li><a href="awards.html">Awards</a></li>
+<li><a href="mygoal.html">My Goals</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h2>Contact Me</h2>
+
+<p>
+Feel free to contact me anytime. 
+I would be happy to connect, communicate, and share ideas with you.
+</p>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<div class="container">
+
+<!-- LEFT -->
+
+<div class="contact-info">
+
+<h2>Get In Touch</h2>
+
+<p>
+Thank you for visiting my portfolio website.
+You can contact me through my social media accounts or by sending a message using the form.
+</p>
+
+<div class="info-box">
+<p><strong>Email:</strong> cunanancyan26@gmail.com</p>
+</div>
+
+<div class="info-box">
+<p><strong>Phone:</strong> 09917045477</p>
+</div>
+
+<div class="info-box">
+<p><strong>Address:</strong> Magalang Pampanga, Philippines</p>
+</div>
+
+<!-- SOCIAL MEDIA -->
+
+<div class="socials">
+
+<a href="https://www.facebook.com/rhianne.cunanan.58" target="_blank" class="facebook">
+Facebook
+</a>
+
+<a href="https://www.instagram.com/cyy_yqnn?igsh=NDI2cDQybGo0eno5" target="_blank" class="instagram">
+Instagram
+</a>
+
+</div>
+
+</div>
+
+<!-- RIGHT -->
+
+<div class="contact-form">
+
+<h2>Send Message</h2>
+
+<form>
+
+<input type="text" placeholder="Enter your name" required>
+
+<input type="email" placeholder="Enter your email" required>
+
+<textarea rows="6" placeholder="Enter your message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Cunanan Rhianne M. | Personal Portfolio Website
+</p>
+
+</footer>
+
+<!-- BURGER MENU SCRIPT -->
+
+<script>
+
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+menuToggle.onclick = function () {
+navLinks.classList.toggle("active");
+};
+
+</script>
+
+</body>
+</html>

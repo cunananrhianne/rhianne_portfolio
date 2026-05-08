@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me | Rhianne Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* HEADER */
+
+header{
+background:#ff69b4;
+padding:15px;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav{
+width:90%;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/* LOGO */
+
+nav h1{
+color:white;
+font-size:30px;
+font-weight:bold;
+}
+
+/* MENU */
+
+.menu-toggle{
+display:none;
+font-size:32px;
+color:white;
+cursor:pointer;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:10px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+padding:10px 15px;
+font-weight:bold;
+border-radius:5px;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+background:white;
+color:#ff69b4;
+}
+
+/* HERO */
+
+.hero{
+background:#808080;
+padding:100px 20px;
+text-align:center;
+color:white;
+border-bottom:4px solid #ff69b4;
+}
+
+.hero h2{
+font-size:65px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:24px;
+max-width:900px;
+margin:auto;
+line-height:1.8;
+}
+
+/* CONTAINER */
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:60px 0;
+}
+
+/* CARDS */
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+margin-bottom:35px;
+border-left:8px solid #ff69b4;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h2{
+margin-bottom:20px;
+color:#ff1493;
+font-size:38px;
+}
+
+.card h3{
+margin-top:20px;
+margin-bottom:15px;
+color:#ff1493;
+font-size:28px;
+}
+
+.card p{
+font-size:19px;
+line-height:2;
+color:#555;
+text-align:justify;
+}
+
+/* PERSONAL INFO */
+
+.info-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.info-box{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:0.3s;
+box-shadow:0 3px 10px rgba(0,0,0,0.08);
+border-top:5px solid #ff69b4;
+}
+
+.info-box:hover{
+transform:translateY(-8px);
+}
+
+.info-box h4{
+color:#ff1493;
+margin-bottom:10px;
+font-size:22px;
+}
+
+.info-box p{
+font-size:16px;
+color:#555;
+line-height:1.7;
+text-align:center;
+}
+
+/* QUOTE SECTION */
+
+.quote{
+background:#ff69b4;
+padding:70px 30px;
+border-radius:35px;
+text-align:center;
+color:white;
+margin-top:50px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.quote h2{
+font-size:60px;
+margin-bottom:25px;
+}
+
+.quote p{
+font-size:24px;
+line-height:2;
+max-width:900px;
+margin:auto;
+}
+
+/* FOOTER */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:60px;
+font-size:18px;
+border-top:4px solid #ff69b4;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+nav{
+flex-wrap:wrap;
+}
+
+.menu-toggle{
+display:block;
+}
+
+nav ul{
+width:100%;
+display:none;
+flex-direction:column;
+text-align:center;
+margin-top:15px;
+background:#ff69b4;
+}
+
+nav ul.show{
+display:flex;
+}
+
+nav ul li{
+margin:10px 0;
+}
+
+.hero{
+padding:80px 20px;
+}
+
+.hero h2{
+font-size:42px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.card{
+padding:25px;
+}
+
+.card h2{
+font-size:30px;
+}
+
+.quote{
+padding:50px 20px;
+border-radius:25px;
+}
+
+.quote h2{
+font-size:38px;
+}
+
+.quote p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<nav>
+
+<h1>Rhianne Portfolio</h1>
+
+<div class="menu-toggle" id="menu-toggle">
+☰
+</div>
+
+<ul id="menu">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="journey.html">Journey</a></li>
+<li><a href="interests.html">Interests</a></li>
+<li><a href="awards.html">Awards</a></li>
+<li><a href="mygoal.html">My Goals</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<h2>About Me</h2>
+
+<p>
+A passionate student who believes in creativity, determination, and continuous learning to achieve success and inspire others.
+</p>
+
+</section>
+
+<!-- CONTENT -->
+
+<div class="container">
+
+<div class="card">
+
+<h2>Hello!</h2>
+
+<p>
+Good day! I am <b>Cunanan Rhianne M.</b>, a passionate and creative student who enjoys web designing, digital creativity, and learning new technologies. 
+I love exploring modern website designs and improving my skills in creating responsive and user-friendly websites.
+<br><br>
+
+I believe that success is achieved through hard work, patience, and determination. Every experience in my life helps me become stronger, more creative, and more motivated to reach my dreams and aspirations.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Educational Background</h3>
+
+<p>
+I am currently studying while continuously improving my knowledge and skills in web development, communication, and creativity. 
+School experiences taught me how to become responsible, hardworking, and confident in facing challenges and opportunities in life.
+</p>
+
+<br>
+
+<h3>Career Goals</h3>
+
+<p>
+My dream is to become a successful and professional web developer in the future. 
+I want to create beautiful, modern, and meaningful websites that can help people and inspire others through creativity and technology.
+</p>
+
+</div>
+
+<!-- INFO BOXES -->
+
+<div class="info-grid">
+
+<div class="info-box">
+
+<h4>💻 Passion</h4>
+
+<p>
+Designing responsive and creative websites that reflect personality and innovation.
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h4>🎯 Dream</h4>
+
+<p>
+To become successful in life while continuing to improve my skills and knowledge.
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h4>🌸 Personality</h4>
+
+<p>
+Creative, hardworking, friendly, motivated, and always willing to learn new things.
+</p>
+
+</div>
+
+<div class="info-box">
+
+<h4>🚀 Inspiration</h4>
+
+<p>
+My family, dreams, and experiences inspire me to continue moving forward in life.
+</p>
+
+</div>
+
+</div>
+
+<!-- QUOTE -->
+
+<div class="quote">
+
+<h2>Believe in Yourself</h2>
+
+<p>
+“Every challenge is an opportunity to grow, learn, and become a better version of yourself.”
+</p>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Cunanan Rhianne M. | Personal Portfolio Website
+</p>
+
+</footer>
+
+<script>
+
+const menuToggle = document.getElementById("menu-toggle");
+const menu = document.getElementById("menu");
+
+menuToggle.onclick = function(){
+menu.classList.toggle("show");
+}
+
+</script>
+
+</body>
+</html>

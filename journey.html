@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Journey | Rhianne Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* HEADER */
+
+header{
+    background:#ff69b4;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:90%;
+    margin:auto;
+    flex-wrap:wrap;
+}
+
+nav h1{
+    color:white;
+    font-size:28px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav ul li{
+    margin:5px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    font-weight:bold;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    background:white;
+    color:#ff69b4;
+}
+
+/* HERO */
+
+.hero{
+    background:#808080;
+    padding:110px 20px;
+    text-align:center;
+    color:white;
+    border-bottom:4px solid #ff69b4;
+}
+
+.hero h2{
+    font-size:65px;
+    margin-bottom:25px;
+}
+
+.hero p{
+    font-size:22px;
+    max-width:900px;
+    margin:auto;
+    line-height:2;
+}
+
+/* CONTAINER */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:70px auto;
+}
+
+/* JOURNEY CARD */
+
+.card{
+    background:white;
+    padding:45px;
+    border-radius:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    line-height:2;
+    border-left:8px solid #ff69b4;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    color:#ff1493;
+    font-size:42px;
+    margin-bottom:25px;
+    text-align:center;
+}
+
+.card p{
+    color:#555;
+    font-size:18px;
+    text-align:justify;
+    margin-bottom:20px;
+}
+
+/* TIMELINE */
+
+.timeline{
+    margin-top:60px;
+}
+
+.timeline h3{
+    color:#ff1493;
+    font-size:36px;
+    margin-bottom:35px;
+    text-align:center;
+}
+
+.timeline-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.timeline-box{
+    background:#fff0f7;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:0.3s;
+    border-top:5px solid #ff69b4;
+}
+
+.timeline-box:hover{
+    transform:translateY(-8px);
+}
+
+.timeline-box h4{
+    color:#ff1493;
+    margin-bottom:15px;
+    font-size:25px;
+}
+
+.timeline-box p{
+    margin:0;
+    font-size:17px;
+    line-height:1.9;
+    color:#555;
+    text-align:left;
+}
+
+/* SPECIAL BANNER */
+
+.special-banner{
+    background:#ea5ca8;
+    width:100%;
+    margin-top:70px;
+    padding:90px 40px;
+    text-align:center;
+    border-radius:35px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.special-banner h2{
+    font-size:70px;
+    color:white;
+    margin-bottom:30px;
+    font-weight:bold;
+    line-height:1.3;
+}
+
+.special-banner p{
+    font-size:24px;
+    color:white;
+    line-height:2;
+    max-width:1000px;
+    margin:auto;
+}
+
+/* FOOTER */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:60px;
+    border-top:4px solid #ff69b4;
+    font-size:18px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    .hero{
+        padding:90px 20px;
+    }
+
+    .hero h2{
+        font-size:42px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .card{
+        padding:25px;
+    }
+
+    .card h2{
+        font-size:32px;
+    }
+
+    .timeline h3{
+        font-size:30px;
+    }
+
+    .special-banner{
+        padding:60px 20px;
+        border-radius:25px;
+    }
+
+    .special-banner h2{
+        font-size:42px;
+    }
+
+    .special-banner p{
+        font-size:18px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<h1>Rhianne Portfolio</h1>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="journey.html">Journey</a></li>
+<li><a href="interests.html">Interests</a></li>
+<li><a href="awards.html">Awards</a></li>
+<li><a href="mygoal.html">My Goals</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<h2>My Journey</h2>
+
+<p>
+A story of growth, determination, learning, and becoming stronger through every experience and challenge in life.
+</p>
+
+</div>
+
+</section>
+
+<!-- CONTENT -->
+
+<div class="container">
+
+<div class="card">
+
+<h2>MY JOURNEY</h2>
+
+<p>
+My journey in life is a continuous path of learning, growth, and becoming stronger through every challenge I face.
+Every experience helped shape me into a more confident, hardworking, and motivated person.
+</p>
+
+<p>
+As a student, I learned the importance of discipline, patience, and perseverance.
+There were moments of difficulty and pressure, but those experiences inspired me to continue improving myself and never give up on my dreams.
+</p>
+
+<p>
+I discovered my passion for creativity and technology through web design and digital learning.
+Creating projects and exploring new ideas helped me become more innovative and open-minded.
+</p>
+
+<p>
+Throughout my journey, I also learned the value of friendship, leadership, teamwork, and self-confidence.
+These lessons continue to guide me as I work toward achieving my goals and becoming successful in the future.
+</p>
+
+<p>
+I believe that every challenge is an opportunity to grow, and every achievement is a reminder that hard work always brings positive results.
+</p>
+
+<!-- TIMELINE -->
+
+<div class="timeline">
+
+<h3>Journey Highlights</h3>
+
+<div class="timeline-grid">
+
+<div class="timeline-box">
+
+<h4>Childhood</h4>
+
+<p>
+A time filled with curiosity, happiness, learning basic values, and discovering my interests and talents.
+</p>
+
+</div>
+
+<div class="timeline-box">
+
+<h4>Student Life</h4>
+
+<p>
+Developed skills, gained knowledge, and learned important life lessons through education and experiences.
+</p>
+
+</div>
+
+<div class="timeline-box">
+
+<h4>Discovering Creativity</h4>
+
+<p>
+Became interested in web design, technology, and creating visually appealing projects and websites.
+</p>
+
+</div>
+
+<div class="timeline-box">
+
+<h4>Future Goals</h4>
+
+<p>
+To become successful, continue learning, and use my skills and creativity to inspire and help others.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SPECIAL BANNER -->
+
+<section class="special-banner">
+
+<h2>Grow • Learn • Succeed</h2>
+
+<p>
+Every step of my journey teaches me valuable lessons about determination, patience, confidence, and success.
+I will continue learning, improving myself, and chasing my dreams while becoming stronger through every experience in life.
+</p>
+
+</section>
+
+</div>
+
+<footer>
+
+<p>
+© 2026 Cunanan Rhianne M. | Personal Portfolio Website
+</p>
+
+</footer>
+
+</body>
+</html>
